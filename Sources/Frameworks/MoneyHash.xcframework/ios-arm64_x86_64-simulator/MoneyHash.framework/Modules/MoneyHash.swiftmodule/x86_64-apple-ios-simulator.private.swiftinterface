@@ -186,6 +186,8 @@ public struct CardBrand : Swift.Codable {
   public let first6Digits: Swift.String
   public let brand: MoneyHash.Brand
   public let brandIconUrl: Swift.String
+  public let first8Digits: Swift.String?
+  public let last4Digits: Swift.String?
   public func encode(to encoder: any Swift.Encoder) throws
   public init(from decoder: any Swift.Decoder) throws
 }
@@ -325,6 +327,7 @@ public protocol MoneyHashSDK {
   func submitCardCVV(intentID: Swift.String, cvv: Swift.String, installmentPlanData: MoneyHash.InstallmentPlanData?) async throws -> MoneyHash.IntentDetails
   func setLogLevel(logLevel: MoneyHash.LogLevel)
   func submitPaymentReceipt(intentId: Swift.String, nativePayReceipt: MoneyHash.NativePayReceipt) async throws -> MoneyHash.IntentDetails
+  func submitPaymentReceipt(intentId: Swift.String, nativePayReceipt: MoneyHash.NativePayReceipt, methodId: Swift.String?) async throws -> MoneyHash.IntentDetails
   @_Concurrency.MainActor func generateApplePayReceipt(applePayData: MoneyHash.ApplePayData) async throws -> MoneyHash.NativePayReceipt
   @available(iOS 16.0, *)
   @_Concurrency.MainActor func generateApplePayReceipt(applePayData: MoneyHash.ApplePayData, recurringPayment: MoneyHash.RecurringPaymentRequest?, automaticReload: MoneyHash.AutomaticReloadPaymentRequest?) async throws -> MoneyHash.NativePayReceipt
@@ -358,10 +361,11 @@ public class CardFormConfiguration : Swift.Codable {
   final public let isCardHolderNameRequired: Swift.Bool
   final public let cardHolderValidations: [Swift.String : Swift.String]
   final public let enableCardNumberValidation: Swift.Bool
-  public init(isCardHolderNameRequired: Swift.Bool = false, cardHolderValidations: [Swift.String : Swift.String] = [:], enableCardNumberValidation: Swift.Bool = true)
+  final public let isCvvRequired: Swift.Bool
+  public init(isCardHolderNameRequired: Swift.Bool = false, cardHolderValidations: [Swift.String : Swift.String] = [:], enableCardNumberValidation: Swift.Bool = true, isCvvRequired: Swift.Bool = true)
+  required public init(from decoder: any Swift.Decoder) throws
   @objc deinit
   public func encode(to encoder: any Swift.Encoder) throws
-  required public init(from decoder: any Swift.Decoder) throws
 }
 public struct EmbedLoaderStyle : Swift.Codable {
   public init(backgroundColor: Swift.String? = nil, color: Swift.String? = nil)

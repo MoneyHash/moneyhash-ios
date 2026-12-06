@@ -7461,6 +7461,128 @@
             ]
           },
           {
+            "kind": "Var",
+            "name": "first8Digits",
+            "printedName": "first8Digits",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9MoneyHash9CardBrandV12first8DigitsSSSgvp",
+            "mangledName": "$s9MoneyHash9CardBrandV12first8DigitsSSSgvp",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9MoneyHash9CardBrandV12first8DigitsSSSgvg",
+                "mangledName": "$s9MoneyHash9CardBrandV12first8DigitsSSSgvg",
+                "moduleName": "MoneyHash",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "last4Digits",
+            "printedName": "last4Digits",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9MoneyHash9CardBrandV11last4DigitsSSSgvp",
+            "mangledName": "$s9MoneyHash9CardBrandV11last4DigitsSSSgvp",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9MoneyHash9CardBrandV11last4DigitsSSSgvg",
+                "mangledName": "$s9MoneyHash9CardBrandV11last4DigitsSSSgvg",
+                "moduleName": "MoneyHash",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
             "kind": "Constructor",
             "name": "init",
             "printedName": "init(from:)",
@@ -13863,6 +13985,58 @@
           },
           {
             "kind": "Function",
+            "name": "submitPaymentReceipt",
+            "printedName": "submitPaymentReceipt(intentId:nativePayReceipt:methodId:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "IntentDetails",
+                "printedName": "MoneyHash.IntentDetails",
+                "usr": "s:9MoneyHash13IntentDetailsV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "NativePayReceipt",
+                "printedName": "MoneyHash.NativePayReceipt",
+                "usr": "s:9MoneyHash16NativePayReceiptV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9MoneyHash0aB3SDKP20submitPaymentReceipt8intentId09nativePayF006methodH0AA13IntentDetailsVSS_AA06NativejF0VSSSgtYaKF",
+            "mangledName": "$s9MoneyHash0aB3SDKP20submitPaymentReceipt8intentId09nativePayF006methodH0AA13IntentDetailsVSS_AA06NativejF0VSSSgtYaKF",
+            "moduleName": "MoneyHash",
+            "genericSig": "<τ_0_0 where τ_0_0 : MoneyHash.MoneyHashSDK>",
+            "sugared_genericSig": "<Self where Self : MoneyHash.MoneyHashSDK>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
             "name": "generateApplePayReceipt",
             "printedName": "generateApplePayReceipt(applePayData:)",
             "children": [
@@ -15386,9 +15560,58 @@
             ]
           },
           {
+            "kind": "Var",
+            "name": "isCvvRequired",
+            "printedName": "isCvvRequired",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9MoneyHash21CardFormConfigurationC13isCvvRequiredSbvp",
+            "mangledName": "$s9MoneyHash21CardFormConfigurationC13isCvvRequiredSbvp",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9MoneyHash21CardFormConfigurationC13isCvvRequiredSbvg",
+                "mangledName": "$s9MoneyHash21CardFormConfigurationC13isCvvRequiredSbvg",
+                "moduleName": "MoneyHash",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(isCardHolderNameRequired:cardHolderValidations:enableCardNumberValidation:)",
+            "printedName": "init(isCardHolderNameRequired:cardHolderValidations:enableCardNumberValidation:isCvvRequired:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -15430,11 +15653,18 @@
                 "printedName": "Swift.Bool",
                 "hasDefaultArg": true,
                 "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:9MoneyHash21CardFormConfigurationC02isC18HolderNameRequired04cardG11Validations06enableC16NumberValidationACSb_SDyS2SGSbtcfc",
-            "mangledName": "$s9MoneyHash21CardFormConfigurationC02isC18HolderNameRequired04cardG11Validations06enableC16NumberValidationACSb_SDyS2SGSbtcfc",
+            "usr": "s:9MoneyHash21CardFormConfigurationC02isC18HolderNameRequired04cardG11Validations06enableC16NumberValidation0f3CvvI0ACSb_SDyS2SGS2btcfc",
+            "mangledName": "$s9MoneyHash21CardFormConfigurationC02isC18HolderNameRequired04cardG11Validations06enableC16NumberValidation0f3CvvI0ACSb_SDyS2SGS2btcfc",
             "moduleName": "MoneyHash",
             "declAttributes": [
               "AccessControl",
@@ -15464,9 +15694,10 @@
             "usr": "s:9MoneyHash21CardFormConfigurationC4fromACs7Decoder_p_tKcfc",
             "mangledName": "$s9MoneyHash21CardFormConfigurationC4fromACs7Decoder_p_tKcfc",
             "moduleName": "MoneyHash",
-            "implicit": true,
             "declAttributes": [
-              "Required"
+              "Required",
+              "AccessControl",
+              "RawDocComment"
             ],
             "throwing": true,
             "init_kind": "Designated"
@@ -41432,23 +41663,37 @@
     {
       "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/SecureTextField\/Models\/CardBrands.swift",
       "kind": "StringLiteral",
-      "offset": 392,
+      "offset": 683,
       "length": 7,
       "value": "\"brand\""
     },
     {
       "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/SecureTextField\/Models\/CardBrands.swift",
       "kind": "StringLiteral",
-      "offset": 428,
+      "offset": 719,
       "length": 14,
       "value": "\"first6Digits\""
     },
     {
       "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/SecureTextField\/Models\/CardBrands.swift",
       "kind": "StringLiteral",
-      "offset": 471,
+      "offset": 762,
       "length": 14,
       "value": "\"brandIconUrl\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/SecureTextField\/Models\/CardBrands.swift",
+      "kind": "StringLiteral",
+      "offset": 805,
+      "length": 14,
+      "value": "\"first8Digits\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/SecureTextField\/Models\/CardBrands.swift",
+      "kind": "StringLiteral",
+      "offset": 847,
+      "length": 13,
+      "value": "\"last4Digits\""
     },
     {
       "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/Models\/State.swift",
@@ -41719,21 +41964,28 @@
     {
       "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/Models\/CardFormConfiguration.swift",
       "kind": "BooleanLiteral",
-      "offset": 2069,
+      "offset": 2540,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/Models\/CardFormConfiguration.swift",
       "kind": "Dictionary",
-      "offset": 2126,
+      "offset": 2597,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/Models\/CardFormConfiguration.swift",
       "kind": "BooleanLiteral",
-      "offset": 2174,
+      "offset": 2645,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/Models\/CardFormConfiguration.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2681,
       "length": 4,
       "value": "true"
     },
@@ -42104,14 +42356,14 @@
     {
       "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/Core\/IntentUseCase.swift",
       "kind": "IntegerLiteral",
-      "offset": 15396,
+      "offset": 15466,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/Core\/IntentUseCase.swift",
       "kind": "IntegerLiteral",
-      "offset": 15423,
+      "offset": 15493,
       "length": 1,
       "value": "0"
     },
@@ -42335,21 +42587,21 @@
     {
       "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/Core\/DefaultMoneyHashSDK.swift",
       "kind": "IntegerLiteral",
-      "offset": 22358,
+      "offset": 22629,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/Core\/DefaultMoneyHashSDK.swift",
       "kind": "IntegerLiteral",
-      "offset": 22385,
+      "offset": 22656,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/Core\/DefaultMoneyHashSDK.swift",
       "kind": "IntegerLiteral",
-      "offset": 23127,
+      "offset": 23398,
       "length": 1,
       "value": "3"
     },
@@ -42617,7 +42869,7 @@
       "kind": "StringLiteral",
       "offset": 97,
       "length": 7,
-      "value": "\"4.2.4\""
+      "value": "\"4.2.5\""
     },
     {
       "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/Constant\/MHConstants.swift",
