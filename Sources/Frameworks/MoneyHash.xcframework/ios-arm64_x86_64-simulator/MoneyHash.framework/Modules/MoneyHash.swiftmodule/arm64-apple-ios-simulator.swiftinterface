@@ -329,6 +329,7 @@ public protocol MoneyHashSDK {
   func submitPaymentReceipt(intentId: Swift.String, nativePayReceipt: MoneyHash.NativePayReceipt) async throws -> MoneyHash.IntentDetails
   func submitPaymentReceipt(intentId: Swift.String, nativePayReceipt: MoneyHash.NativePayReceipt, methodId: Swift.String?) async throws -> MoneyHash.IntentDetails
   @_Concurrency.MainActor func generateApplePayReceipt(applePayData: MoneyHash.ApplePayData) async throws -> MoneyHash.NativePayReceipt
+  @_Concurrency.MainActor func generateApplePayReceipt(depositAmount: Swift.Double, applePayData: MoneyHash.ApplePayData) async throws -> MoneyHash.NativePayReceipt
   @available(iOS 16.0, *)
   @_Concurrency.MainActor func generateApplePayReceipt(applePayData: MoneyHash.ApplePayData, recurringPayment: MoneyHash.RecurringPaymentRequest?, automaticReload: MoneyHash.AutomaticReloadPaymentRequest?) async throws -> MoneyHash.NativePayReceipt
   @_Concurrency.MainActor func generateApplePayReceipt(depositAmount: Swift.Double, merchantIdentifier: Swift.String, currencyCode: Swift.String, countryCode: Swift.String, supportedNetworks: [Swift.String]?, merchantCapabilities: [Swift.String]?) async throws -> MoneyHash.NativePayReceipt
