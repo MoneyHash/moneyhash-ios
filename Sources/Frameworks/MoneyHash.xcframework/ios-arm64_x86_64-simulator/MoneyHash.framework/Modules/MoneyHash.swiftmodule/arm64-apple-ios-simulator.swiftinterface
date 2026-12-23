@@ -214,9 +214,23 @@ public class MoneyHashSDKBuilder {
   @discardableResult
   public func setPublicKey(_ key: Swift.String) -> MoneyHash.MoneyHashSDKBuilder
   @discardableResult
+  public func setRegion(_ region: MoneyHash.Region) -> MoneyHash.MoneyHashSDKBuilder
+  @discardableResult
   public func setApplePayConfiguration(_ applePayConfiguration: MoneyHash.ApplePayConfiguration) -> MoneyHash.MoneyHashSDKBuilder
   public func build() -> any MoneyHash.MoneyHashSDK
   @objc deinit
+}
+public enum Region : Swift.String, Swift.Codable, Swift.CaseIterable {
+  case sa
+  public init?(rawValue: Swift.String)
+  public typealias AllCases = [MoneyHash.Region]
+  public typealias RawValue = Swift.String
+  nonisolated public static var allCases: [MoneyHash.Region] {
+    get
+  }
+  public var rawValue: Swift.String {
+    get
+  }
 }
 public enum IntentStateDetails : Swift.Codable {
   case methodSelection(methods: MoneyHash.IntentMethods?)
@@ -347,6 +361,7 @@ public protocol MoneyHashSDK {
   func updateFees(intentId: Swift.String, fees: [MoneyHash.FeeItem]) async throws -> MoneyHash.FeesData?
   func updateDiscount(intentId: Swift.String, discount: MoneyHash.DiscountItem) async throws -> MoneyHash.DiscountData?
   func setPublicKey(_ key: Swift.String)
+  func setRegion(_ region: MoneyHash.Region)
   func setIntentSecret(_ secret: Swift.String)
   func selectInstallmentPlan(intentId: Swift.String, installmentPlanData: MoneyHash.InstallmentPlanData) async throws -> MoneyHash.IntentDetails
   func getInstallmentPlans(amount: Swift.Double, currency: Swift.String, first6Digits: Swift.String?) async throws -> [MoneyHash.InstallmentPlan]
@@ -357,6 +372,10 @@ public protocol MoneyHashSDK {
   func renderSubscriptionEmbed(on viewController: UIKit.UIViewController, intentId: Swift.String, embedStyle: MoneyHash.EmbedStyle?, completionHandler: @escaping (Swift.Result<MoneyHash.IntentDetails, any Swift.Error>) -> Swift.Void)
   func renderCreateBankAccountTokenEmbed(on viewController: UIKit.UIViewController, intentId: Swift.String, completionHandler: @escaping (Swift.Result<MoneyHash.BankAccountTokenizationStatus, any Swift.Error>) -> Swift.Void)
   func tokenizeReceipt(receipt: Swift.String, methodId: Swift.String, cardTokenIntentId: Swift.String) async throws -> Swift.String
+  func checkBNPLEligibility(intentId: Swift.String, method: Swift.String) async throws -> MoneyHash.BNPLEligibility
+  func checkBNPLEligibility(method: Swift.String, amount: Swift.Double, currency: Swift.String, phoneNumber: Swift.String, email: Swift.String) async throws -> MoneyHash.BNPLEligibility
+  func getSupportedCurrencies() async throws -> [MoneyHash.Currency]
+  func convertAmount(amount: Swift.Double, currency: Swift.String, targetCurrencies: [Swift.String], detectLocalCurrency: Swift.Bool?, payerIp: Swift.String?) async throws -> MoneyHash.ConvertAmountResponse
 }
 public class CardFormConfiguration : Swift.Codable {
   final public let isCardHolderNameRequired: Swift.Bool
@@ -610,7 +629,16 @@ public struct SavedCard : Swift.Codable {
   public let cvvConfig: MoneyHash.CvvConfig?
   public let type: MoneyHash.IntentMethodType?
   public let first6Digits: Swift.String?
-  public init(id: Swift.String?, brand: Swift.String?, last4: Swift.String?, expiryMonth: Swift.String?, expiryYear: Swift.String?, country: Swift.String?, logo: Swift.String?, requireCvv: Swift.Bool?, cvvConfig: MoneyHash.CvvConfig?, type: MoneyHash.IntentMethodType?, first6Digits: Swift.String?)
+  public let tokensAvailable: MoneyHash.TokensAvailable?
+  public init(id: Swift.String?, brand: Swift.String?, last4: Swift.String?, expiryMonth: Swift.String?, expiryYear: Swift.String?, country: Swift.String?, logo: Swift.String?, requireCvv: Swift.Bool?, cvvConfig: MoneyHash.CvvConfig?, type: MoneyHash.IntentMethodType?, first6Digits: Swift.String?, tokensAvailable: MoneyHash.TokensAvailable? = nil)
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct TokensAvailable : Swift.Codable {
+  public let network: Swift.Bool?
+  public let pan: Swift.Bool?
+  public let provider: Swift.Bool?
+  public init(network: Swift.Bool?, pan: Swift.Bool?, provider: Swift.Bool?)
   public func encode(to encoder: any Swift.Encoder) throws
   public init(from decoder: any Swift.Decoder) throws
 }
@@ -922,6 +950,56 @@ public struct LookupData : Swift.Codable, Swift.Sendable {
   public func encode(to encoder: any Swift.Encoder) throws
   public init(from decoder: any Swift.Decoder) throws
 }
+public struct BNPLEligibility : Swift.Codable, Swift.Equatable, Swift.Sendable {
+  public let method: Swift.String
+  public let eligible: Swift.Bool?
+  public let reason: MoneyHash.BNPLEligibilityReason?
+  public static func == (a: MoneyHash.BNPLEligibility, b: MoneyHash.BNPLEligibility) -> Swift.Bool
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public enum BNPLEligibilityReason : Swift.RawRepresentable, Swift.Codable, Swift.Equatable, Swift.Sendable {
+  case notAvailable
+  case orderAmountTooHigh
+  case orderAmountTooLow
+  case missingEmail
+  case missingPhoneNumber
+  case notSupported
+  case other(Swift.String)
+  public init(rawValue: Swift.String)
+  public var rawValue: Swift.String {
+    get
+  }
+  public typealias RawValue = Swift.String
+}
+public struct Currency : Swift.Codable, Swift.Equatable, Swift.Sendable {
+  public let code: Swift.String
+  public let name: Swift.String
+  public let minorUnit: Swift.Int
+  public static func == (a: MoneyHash.Currency, b: MoneyHash.Currency) -> Swift.Bool
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct ConvertAmountResponse : Swift.Codable, Swift.Equatable, Swift.Sendable {
+  public let amount: Swift.Double
+  public let currency: Swift.String
+  public let localCurrency: Swift.String?
+  public let conversions: [MoneyHash.ConvertedAmount]
+  public static func == (a: MoneyHash.ConvertAmountResponse, b: MoneyHash.ConvertAmountResponse) -> Swift.Bool
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct ConvertedAmount : Swift.Codable, Swift.Equatable, Swift.Sendable {
+  public let currency: Swift.String
+  public let amount: Swift.Double
+  public let minorUnit: Swift.Int
+  public let rate: Swift.Double
+  public let rateAt: Swift.String
+  public let source: Swift.String
+  public static func == (a: MoneyHash.ConvertedAmount, b: MoneyHash.ConvertedAmount) -> Swift.Bool
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
 public struct ApplePayConfiguration : Swift.Codable {
   public let collectibleBillingData: [MoneyHash.CollectibleBillingData]?
   public let merchantDisplayName: Swift.String
@@ -1023,6 +1101,9 @@ extension MoneyHash.DiscountType : Swift.RawRepresentable {}
 extension MoneyHash.Brand : Swift.Equatable {}
 extension MoneyHash.Brand : Swift.Hashable {}
 extension MoneyHash.Brand : Swift.RawRepresentable {}
+extension MoneyHash.Region : Swift.Equatable {}
+extension MoneyHash.Region : Swift.Hashable {}
+extension MoneyHash.Region : Swift.RawRepresentable {}
 extension MoneyHash.InputFieldType : Swift.Equatable {}
 extension MoneyHash.InputFieldType : Swift.Hashable {}
 extension MoneyHash.InputFieldType : Swift.RawRepresentable {}

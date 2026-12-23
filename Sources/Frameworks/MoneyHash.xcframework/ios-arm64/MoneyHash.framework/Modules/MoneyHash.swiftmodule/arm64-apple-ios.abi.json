@@ -8240,6 +8240,13 @@
         ]
       },
       {
+        "kind": "Import",
+        "name": "MoneyHashShared",
+        "printedName": "MoneyHashShared",
+        "declKind": "Import",
+        "moduleName": "MoneyHash"
+      },
+      {
         "kind": "TypeDecl",
         "name": "MoneyHashSDKBuilder",
         "printedName": "MoneyHashSDKBuilder",
@@ -8297,6 +8304,35 @@
           },
           {
             "kind": "Function",
+            "name": "setRegion",
+            "printedName": "setRegion(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "MoneyHashSDKBuilder",
+                "printedName": "MoneyHash.MoneyHashSDKBuilder",
+                "usr": "s:9MoneyHash0aB10SDKBuilderC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Region",
+                "printedName": "MoneyHash.Region",
+                "usr": "s:9MoneyHash6RegionO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9MoneyHash0aB10SDKBuilderC9setRegionyAcA0E0OF",
+            "mangledName": "$s9MoneyHash0aB10SDKBuilderC9setRegionyAcA0E0OF",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "AccessControl",
+              "DiscardableResult",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
             "name": "setApplePayConfiguration",
             "printedName": "setApplePayConfiguration(_:)",
             "children": [
@@ -8319,8 +8355,7 @@
             "moduleName": "MoneyHash",
             "declAttributes": [
               "AccessControl",
-              "DiscardableResult",
-              "RawDocComment"
+              "DiscardableResult"
             ],
             "funcSelfKind": "NonMutating"
           },
@@ -8369,6 +8404,287 @@
             "printedName": "Escapable",
             "usr": "s:s9EscapableP",
             "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "Region",
+        "printedName": "Region",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "sa",
+            "printedName": "sa",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(MoneyHash.Region.Type) -> MoneyHash.Region",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Region",
+                    "printedName": "MoneyHash.Region",
+                    "usr": "s:9MoneyHash6RegionO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "MoneyHash.Region.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Region",
+                        "printedName": "MoneyHash.Region",
+                        "usr": "s:9MoneyHash6RegionO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:9MoneyHash6RegionO2sayA2CmF",
+            "mangledName": "$s9MoneyHash6RegionO2sayA2CmF",
+            "moduleName": "MoneyHash"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "MoneyHash.Region?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Region",
+                    "printedName": "MoneyHash.Region",
+                    "usr": "s:9MoneyHash6RegionO"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:9MoneyHash6RegionO8rawValueACSgSS_tcfc",
+            "mangledName": "$s9MoneyHash6RegionO8rawValueACSgSS_tcfc",
+            "moduleName": "MoneyHash",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9MoneyHash6RegionO8rawValueSSvp",
+            "mangledName": "$s9MoneyHash6RegionO8rawValueSSvp",
+            "moduleName": "MoneyHash",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9MoneyHash6RegionO8rawValueSSvg",
+                "mangledName": "$s9MoneyHash6RegionO8rawValueSSvg",
+                "moduleName": "MoneyHash",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "allCases",
+            "printedName": "allCases",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[MoneyHash.Region]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Region",
+                    "printedName": "MoneyHash.Region",
+                    "usr": "s:9MoneyHash6RegionO"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9MoneyHash6RegionO8allCasesSayACGvpZ",
+            "mangledName": "$s9MoneyHash6RegionO8allCasesSayACGvpZ",
+            "moduleName": "MoneyHash",
+            "static": true,
+            "implicit": true,
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[MoneyHash.Region]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Region",
+                        "printedName": "MoneyHash.Region",
+                        "usr": "s:9MoneyHash6RegionO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9MoneyHash6RegionO8allCasesSayACGvgZ",
+                "mangledName": "$s9MoneyHash6RegionO8allCasesSayACGvgZ",
+                "moduleName": "MoneyHash",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:9MoneyHash6RegionO",
+        "mangledName": "$s9MoneyHash6RegionO",
+        "moduleName": "MoneyHash",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "enumRawTypeName": "String",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CaseIterable",
+            "printedName": "CaseIterable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "AllCases",
+                "printedName": "AllCases",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[MoneyHash.Region]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Region",
+                        "printedName": "MoneyHash.Region",
+                        "usr": "s:9MoneyHash6RegionO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s12CaseIterableP",
+            "mangledName": "$ss12CaseIterableP"
           }
         ]
       },
@@ -14845,6 +15161,36 @@
           },
           {
             "kind": "Function",
+            "name": "setRegion",
+            "printedName": "setRegion(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Region",
+                "printedName": "MoneyHash.Region",
+                "usr": "s:9MoneyHash6RegionO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9MoneyHash0aB3SDKP9setRegionyyAA0E0OF",
+            "mangledName": "$s9MoneyHash0aB3SDKP9setRegionyyAA0E0OF",
+            "moduleName": "MoneyHash",
+            "genericSig": "<τ_0_0 where τ_0_0 : MoneyHash.MoneyHashSDK>",
+            "sugared_genericSig": "<Self where Self : MoneyHash.MoneyHashSDK>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
             "name": "setIntentSecret",
             "printedName": "setIntentSecret(_:)",
             "children": [
@@ -15364,6 +15710,214 @@
             "declKind": "Func",
             "usr": "s:9MoneyHash0aB3SDKP15tokenizeReceipt7receipt8methodId015cardTokenIntentH0S2S_S2StYaKF",
             "mangledName": "$s9MoneyHash0aB3SDKP15tokenizeReceipt7receipt8methodId015cardTokenIntentH0S2S_S2StYaKF",
+            "moduleName": "MoneyHash",
+            "genericSig": "<τ_0_0 where τ_0_0 : MoneyHash.MoneyHashSDK>",
+            "sugared_genericSig": "<Self where Self : MoneyHash.MoneyHashSDK>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "checkBNPLEligibility",
+            "printedName": "checkBNPLEligibility(intentId:method:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BNPLEligibility",
+                "printedName": "MoneyHash.BNPLEligibility",
+                "usr": "s:9MoneyHash15BNPLEligibilityV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9MoneyHash0aB3SDKP20checkBNPLEligibility8intentId6methodAA0E0VSS_SStYaKF",
+            "mangledName": "$s9MoneyHash0aB3SDKP20checkBNPLEligibility8intentId6methodAA0E0VSS_SStYaKF",
+            "moduleName": "MoneyHash",
+            "genericSig": "<τ_0_0 where τ_0_0 : MoneyHash.MoneyHashSDK>",
+            "sugared_genericSig": "<Self where Self : MoneyHash.MoneyHashSDK>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "checkBNPLEligibility",
+            "printedName": "checkBNPLEligibility(method:amount:currency:phoneNumber:email:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BNPLEligibility",
+                "printedName": "MoneyHash.BNPLEligibility",
+                "usr": "s:9MoneyHash15BNPLEligibilityV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9MoneyHash0aB3SDKP20checkBNPLEligibility6method6amount8currency11phoneNumber5emailAA0E0VSS_SdS3StYaKF",
+            "mangledName": "$s9MoneyHash0aB3SDKP20checkBNPLEligibility6method6amount8currency11phoneNumber5emailAA0E0VSS_SdS3StYaKF",
+            "moduleName": "MoneyHash",
+            "genericSig": "<τ_0_0 where τ_0_0 : MoneyHash.MoneyHashSDK>",
+            "sugared_genericSig": "<Self where Self : MoneyHash.MoneyHashSDK>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getSupportedCurrencies",
+            "printedName": "getSupportedCurrencies()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[MoneyHash.Currency]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Currency",
+                    "printedName": "MoneyHash.Currency",
+                    "usr": "s:9MoneyHash8CurrencyV"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9MoneyHash0aB3SDKP22getSupportedCurrenciesSayAA8CurrencyVGyYaKF",
+            "mangledName": "$s9MoneyHash0aB3SDKP22getSupportedCurrenciesSayAA8CurrencyVGyYaKF",
+            "moduleName": "MoneyHash",
+            "genericSig": "<τ_0_0 where τ_0_0 : MoneyHash.MoneyHashSDK>",
+            "sugared_genericSig": "<Self where Self : MoneyHash.MoneyHashSDK>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "convertAmount",
+            "printedName": "convertAmount(amount:currency:targetCurrencies:detectLocalCurrency:payerIp:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ConvertAmountResponse",
+                "printedName": "MoneyHash.ConvertAmountResponse",
+                "usr": "s:9MoneyHash21ConvertAmountResponseV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sa"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Bool?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9MoneyHash0aB3SDKP13convertAmount6amount8currency16targetCurrencies19detectLocalCurrency7payerIpAA07ConvertE8ResponseVSd_SSSaySSGSbSgSSSgtYaKF",
+            "mangledName": "$s9MoneyHash0aB3SDKP13convertAmount6amount8currency16targetCurrencies19detectLocalCurrency7payerIpAA07ConvertE8ResponseVSd_SSSaySSGSbSgSSSgtYaKF",
             "moduleName": "MoneyHash",
             "genericSig": "<τ_0_0 where τ_0_0 : MoneyHash.MoneyHashSDK>",
             "sugared_genericSig": "<Self where Self : MoneyHash.MoneyHashSDK>",
@@ -26073,9 +26627,70 @@
             ]
           },
           {
+            "kind": "Var",
+            "name": "tokensAvailable",
+            "printedName": "tokensAvailable",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "MoneyHash.TokensAvailable?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "TokensAvailable",
+                    "printedName": "MoneyHash.TokensAvailable",
+                    "usr": "s:9MoneyHash15TokensAvailableV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9MoneyHash9SavedCardV15tokensAvailableAA06TokensF0VSgvp",
+            "mangledName": "$s9MoneyHash9SavedCardV15tokensAvailableAA06TokensF0VSgvp",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "MoneyHash.TokensAvailable?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "TokensAvailable",
+                        "printedName": "MoneyHash.TokensAvailable",
+                        "usr": "s:9MoneyHash15TokensAvailableV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9MoneyHash9SavedCardV15tokensAvailableAA06TokensF0VSgvg",
+                "mangledName": "$s9MoneyHash9SavedCardV15tokensAvailableAA06TokensF0VSgvg",
+                "moduleName": "MoneyHash",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(id:brand:last4:expiryMonth:expiryYear:country:logo:requireCvv:cvvConfig:type:first6Digits:)",
+            "printedName": "init(id:brand:last4:expiryMonth:expiryYear:country:logo:requireCvv:cvvConfig:type:first6Digits:tokensAvailable:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -26236,11 +26851,26 @@
                   }
                 ],
                 "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "MoneyHash.TokensAvailable?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "TokensAvailable",
+                    "printedName": "MoneyHash.TokensAvailable",
+                    "usr": "s:9MoneyHash15TokensAvailableV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:9MoneyHash9SavedCardV2id5brand5last411expiryMonth0H4Year7country4logo10requireCvv9cvvConfig4type12first6DigitsACSSSg_A6OSbSgAA0nP0VSgAA16IntentMethodTypeOSgAOtcfc",
-            "mangledName": "$s9MoneyHash9SavedCardV2id5brand5last411expiryMonth0H4Year7country4logo10requireCvv9cvvConfig4type12first6DigitsACSSSg_A6OSbSgAA0nP0VSgAA16IntentMethodTypeOSgAOtcfc",
+            "usr": "s:9MoneyHash9SavedCardV2id5brand5last411expiryMonth0H4Year7country4logo10requireCvv9cvvConfig4type12first6Digits15tokensAvailableACSSSg_A6PSbSgAA0nP0VSgAA16IntentMethodTypeOSgApA06TokensU0VSgtcfc",
+            "mangledName": "$s9MoneyHash9SavedCardV2id5brand5last411expiryMonth0H4Year7country4logo10requireCvv9cvvConfig4type12first6Digits15tokensAvailableACSSSg_A6PSbSgAA0nP0VSgAA16IntentMethodTypeOSgApA06TokensU0VSgtcfc",
             "moduleName": "MoneyHash",
             "declAttributes": [
               "AccessControl",
@@ -26303,6 +26933,348 @@
         "declKind": "Struct",
         "usr": "s:9MoneyHash9SavedCardV",
         "mangledName": "$s9MoneyHash9SavedCardV",
+        "moduleName": "MoneyHash",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "TokensAvailable",
+        "printedName": "TokensAvailable",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "network",
+            "printedName": "network",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Bool?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9MoneyHash15TokensAvailableV7networkSbSgvp",
+            "mangledName": "$s9MoneyHash15TokensAvailableV7networkSbSgvp",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.Bool?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Bool",
+                        "printedName": "Swift.Bool",
+                        "usr": "s:Sb"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9MoneyHash15TokensAvailableV7networkSbSgvg",
+                "mangledName": "$s9MoneyHash15TokensAvailableV7networkSbSgvg",
+                "moduleName": "MoneyHash",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "pan",
+            "printedName": "pan",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Bool?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9MoneyHash15TokensAvailableV3panSbSgvp",
+            "mangledName": "$s9MoneyHash15TokensAvailableV3panSbSgvp",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.Bool?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Bool",
+                        "printedName": "Swift.Bool",
+                        "usr": "s:Sb"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9MoneyHash15TokensAvailableV3panSbSgvg",
+                "mangledName": "$s9MoneyHash15TokensAvailableV3panSbSgvg",
+                "moduleName": "MoneyHash",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "provider",
+            "printedName": "provider",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Bool?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9MoneyHash15TokensAvailableV8providerSbSgvp",
+            "mangledName": "$s9MoneyHash15TokensAvailableV8providerSbSgvp",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.Bool?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Bool",
+                        "printedName": "Swift.Bool",
+                        "usr": "s:Sb"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9MoneyHash15TokensAvailableV8providerSbSgvg",
+                "mangledName": "$s9MoneyHash15TokensAvailableV8providerSbSgvg",
+                "moduleName": "MoneyHash",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(network:pan:provider:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "TokensAvailable",
+                "printedName": "MoneyHash.TokensAvailable",
+                "usr": "s:9MoneyHash15TokensAvailableV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Bool?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Bool?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Bool?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:9MoneyHash15TokensAvailableV7network3pan8providerACSbSg_A2Gtcfc",
+            "mangledName": "$s9MoneyHash15TokensAvailableV7network3pan8providerACSbSg_A2Gtcfc",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "TokensAvailable",
+                "printedName": "MoneyHash.TokensAvailable",
+                "usr": "s:9MoneyHash15TokensAvailableV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decoder",
+                "printedName": "any Swift.Decoder",
+                "usr": "s:s7DecoderP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:9MoneyHash15TokensAvailableV4fromACs7Decoder_p_tKcfc",
+            "mangledName": "$s9MoneyHash15TokensAvailableV4fromACs7Decoder_p_tKcfc",
+            "moduleName": "MoneyHash",
+            "implicit": true,
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "encode",
+            "printedName": "encode(to:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Encoder",
+                "printedName": "any Swift.Encoder",
+                "usr": "s:s7EncoderP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9MoneyHash15TokensAvailableV6encode2toys7Encoder_p_tKF",
+            "mangledName": "$s9MoneyHash15TokensAvailableV6encode2toys7Encoder_p_tKF",
+            "moduleName": "MoneyHash",
+            "implicit": true,
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:9MoneyHash15TokensAvailableV",
+        "mangledName": "$s9MoneyHash15TokensAvailableV",
         "moduleName": "MoneyHash",
         "declAttributes": [
           "AccessControl",
@@ -37858,6 +38830,1831 @@
         ]
       },
       {
+        "kind": "Import",
+        "name": "MoneyHashShared",
+        "printedName": "MoneyHashShared",
+        "declKind": "Import",
+        "moduleName": "MoneyHash"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "BNPLEligibility",
+        "printedName": "BNPLEligibility",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "method",
+            "printedName": "method",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9MoneyHash15BNPLEligibilityV6methodSSvp",
+            "mangledName": "$s9MoneyHash15BNPLEligibilityV6methodSSvp",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9MoneyHash15BNPLEligibilityV6methodSSvg",
+                "mangledName": "$s9MoneyHash15BNPLEligibilityV6methodSSvg",
+                "moduleName": "MoneyHash",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "eligible",
+            "printedName": "eligible",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Bool?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9MoneyHash15BNPLEligibilityV8eligibleSbSgvp",
+            "mangledName": "$s9MoneyHash15BNPLEligibilityV8eligibleSbSgvp",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.Bool?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Bool",
+                        "printedName": "Swift.Bool",
+                        "usr": "s:Sb"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9MoneyHash15BNPLEligibilityV8eligibleSbSgvg",
+                "mangledName": "$s9MoneyHash15BNPLEligibilityV8eligibleSbSgvg",
+                "moduleName": "MoneyHash",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "reason",
+            "printedName": "reason",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "MoneyHash.BNPLEligibilityReason?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BNPLEligibilityReason",
+                    "printedName": "MoneyHash.BNPLEligibilityReason",
+                    "usr": "s:9MoneyHash21BNPLEligibilityReasonO"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9MoneyHash15BNPLEligibilityV6reasonAA0C6ReasonOSgvp",
+            "mangledName": "$s9MoneyHash15BNPLEligibilityV6reasonAA0C6ReasonOSgvp",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "MoneyHash.BNPLEligibilityReason?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BNPLEligibilityReason",
+                        "printedName": "MoneyHash.BNPLEligibilityReason",
+                        "usr": "s:9MoneyHash21BNPLEligibilityReasonO"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9MoneyHash15BNPLEligibilityV6reasonAA0C6ReasonOSgvg",
+                "mangledName": "$s9MoneyHash15BNPLEligibilityV6reasonAA0C6ReasonOSgvg",
+                "moduleName": "MoneyHash",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BNPLEligibility",
+                "printedName": "MoneyHash.BNPLEligibility",
+                "usr": "s:9MoneyHash15BNPLEligibilityV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decoder",
+                "printedName": "any Swift.Decoder",
+                "usr": "s:s7DecoderP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:9MoneyHash15BNPLEligibilityV4fromACs7Decoder_p_tKcfc",
+            "mangledName": "$s9MoneyHash15BNPLEligibilityV4fromACs7Decoder_p_tKcfc",
+            "moduleName": "MoneyHash",
+            "implicit": true,
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "encode",
+            "printedName": "encode(to:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Encoder",
+                "printedName": "any Swift.Encoder",
+                "usr": "s:s7EncoderP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9MoneyHash15BNPLEligibilityV6encode2toys7Encoder_p_tKF",
+            "mangledName": "$s9MoneyHash15BNPLEligibilityV6encode2toys7Encoder_p_tKF",
+            "moduleName": "MoneyHash",
+            "implicit": true,
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "BNPLEligibility",
+                "printedName": "MoneyHash.BNPLEligibility",
+                "usr": "s:9MoneyHash15BNPLEligibilityV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "BNPLEligibility",
+                "printedName": "MoneyHash.BNPLEligibility",
+                "usr": "s:9MoneyHash15BNPLEligibilityV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9MoneyHash15BNPLEligibilityV2eeoiySbAC_ACtFZ",
+            "mangledName": "$s9MoneyHash15BNPLEligibilityV2eeoiySbAC_ACtFZ",
+            "moduleName": "MoneyHash",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:9MoneyHash15BNPLEligibilityV",
+        "mangledName": "$s9MoneyHash15BNPLEligibilityV",
+        "moduleName": "MoneyHash",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "BNPLEligibilityReason",
+        "printedName": "BNPLEligibilityReason",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "notAvailable",
+            "printedName": "notAvailable",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(MoneyHash.BNPLEligibilityReason.Type) -> MoneyHash.BNPLEligibilityReason",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BNPLEligibilityReason",
+                    "printedName": "MoneyHash.BNPLEligibilityReason",
+                    "usr": "s:9MoneyHash21BNPLEligibilityReasonO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "MoneyHash.BNPLEligibilityReason.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BNPLEligibilityReason",
+                        "printedName": "MoneyHash.BNPLEligibilityReason",
+                        "usr": "s:9MoneyHash21BNPLEligibilityReasonO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:9MoneyHash21BNPLEligibilityReasonO12notAvailableyA2CmF",
+            "mangledName": "$s9MoneyHash21BNPLEligibilityReasonO12notAvailableyA2CmF",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "orderAmountTooHigh",
+            "printedName": "orderAmountTooHigh",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(MoneyHash.BNPLEligibilityReason.Type) -> MoneyHash.BNPLEligibilityReason",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BNPLEligibilityReason",
+                    "printedName": "MoneyHash.BNPLEligibilityReason",
+                    "usr": "s:9MoneyHash21BNPLEligibilityReasonO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "MoneyHash.BNPLEligibilityReason.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BNPLEligibilityReason",
+                        "printedName": "MoneyHash.BNPLEligibilityReason",
+                        "usr": "s:9MoneyHash21BNPLEligibilityReasonO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:9MoneyHash21BNPLEligibilityReasonO18orderAmountTooHighyA2CmF",
+            "mangledName": "$s9MoneyHash21BNPLEligibilityReasonO18orderAmountTooHighyA2CmF",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "orderAmountTooLow",
+            "printedName": "orderAmountTooLow",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(MoneyHash.BNPLEligibilityReason.Type) -> MoneyHash.BNPLEligibilityReason",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BNPLEligibilityReason",
+                    "printedName": "MoneyHash.BNPLEligibilityReason",
+                    "usr": "s:9MoneyHash21BNPLEligibilityReasonO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "MoneyHash.BNPLEligibilityReason.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BNPLEligibilityReason",
+                        "printedName": "MoneyHash.BNPLEligibilityReason",
+                        "usr": "s:9MoneyHash21BNPLEligibilityReasonO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:9MoneyHash21BNPLEligibilityReasonO17orderAmountTooLowyA2CmF",
+            "mangledName": "$s9MoneyHash21BNPLEligibilityReasonO17orderAmountTooLowyA2CmF",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "missingEmail",
+            "printedName": "missingEmail",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(MoneyHash.BNPLEligibilityReason.Type) -> MoneyHash.BNPLEligibilityReason",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BNPLEligibilityReason",
+                    "printedName": "MoneyHash.BNPLEligibilityReason",
+                    "usr": "s:9MoneyHash21BNPLEligibilityReasonO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "MoneyHash.BNPLEligibilityReason.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BNPLEligibilityReason",
+                        "printedName": "MoneyHash.BNPLEligibilityReason",
+                        "usr": "s:9MoneyHash21BNPLEligibilityReasonO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:9MoneyHash21BNPLEligibilityReasonO12missingEmailyA2CmF",
+            "mangledName": "$s9MoneyHash21BNPLEligibilityReasonO12missingEmailyA2CmF",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "missingPhoneNumber",
+            "printedName": "missingPhoneNumber",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(MoneyHash.BNPLEligibilityReason.Type) -> MoneyHash.BNPLEligibilityReason",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BNPLEligibilityReason",
+                    "printedName": "MoneyHash.BNPLEligibilityReason",
+                    "usr": "s:9MoneyHash21BNPLEligibilityReasonO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "MoneyHash.BNPLEligibilityReason.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BNPLEligibilityReason",
+                        "printedName": "MoneyHash.BNPLEligibilityReason",
+                        "usr": "s:9MoneyHash21BNPLEligibilityReasonO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:9MoneyHash21BNPLEligibilityReasonO18missingPhoneNumberyA2CmF",
+            "mangledName": "$s9MoneyHash21BNPLEligibilityReasonO18missingPhoneNumberyA2CmF",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "notSupported",
+            "printedName": "notSupported",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(MoneyHash.BNPLEligibilityReason.Type) -> MoneyHash.BNPLEligibilityReason",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BNPLEligibilityReason",
+                    "printedName": "MoneyHash.BNPLEligibilityReason",
+                    "usr": "s:9MoneyHash21BNPLEligibilityReasonO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "MoneyHash.BNPLEligibilityReason.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BNPLEligibilityReason",
+                        "printedName": "MoneyHash.BNPLEligibilityReason",
+                        "usr": "s:9MoneyHash21BNPLEligibilityReasonO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:9MoneyHash21BNPLEligibilityReasonO12notSupportedyA2CmF",
+            "mangledName": "$s9MoneyHash21BNPLEligibilityReasonO12notSupportedyA2CmF",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "other",
+            "printedName": "other",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(MoneyHash.BNPLEligibilityReason.Type) -> (Swift.String) -> MoneyHash.BNPLEligibilityReason",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.String) -> MoneyHash.BNPLEligibilityReason",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BNPLEligibilityReason",
+                        "printedName": "MoneyHash.BNPLEligibilityReason",
+                        "usr": "s:9MoneyHash21BNPLEligibilityReasonO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "MoneyHash.BNPLEligibilityReason.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BNPLEligibilityReason",
+                        "printedName": "MoneyHash.BNPLEligibilityReason",
+                        "usr": "s:9MoneyHash21BNPLEligibilityReasonO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:9MoneyHash21BNPLEligibilityReasonO5otheryACSScACmF",
+            "mangledName": "$s9MoneyHash21BNPLEligibilityReasonO5otheryACSScACmF",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BNPLEligibilityReason",
+                "printedName": "MoneyHash.BNPLEligibilityReason",
+                "usr": "s:9MoneyHash21BNPLEligibilityReasonO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:9MoneyHash21BNPLEligibilityReasonO8rawValueACSS_tcfc",
+            "mangledName": "$s9MoneyHash21BNPLEligibilityReasonO8rawValueACSS_tcfc",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9MoneyHash21BNPLEligibilityReasonO8rawValueSSvp",
+            "mangledName": "$s9MoneyHash21BNPLEligibilityReasonO8rawValueSSvp",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9MoneyHash21BNPLEligibilityReasonO8rawValueSSvg",
+                "mangledName": "$s9MoneyHash21BNPLEligibilityReasonO8rawValueSSvg",
+                "moduleName": "MoneyHash",
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:9MoneyHash21BNPLEligibilityReasonO",
+        "mangledName": "$s9MoneyHash21BNPLEligibilityReasonO",
+        "moduleName": "MoneyHash",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MoneyHash",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "MoneyHashShared",
+        "printedName": "MoneyHashShared",
+        "declKind": "Import",
+        "moduleName": "MoneyHash"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "Currency",
+        "printedName": "Currency",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "code",
+            "printedName": "code",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9MoneyHash8CurrencyV4codeSSvp",
+            "mangledName": "$s9MoneyHash8CurrencyV4codeSSvp",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9MoneyHash8CurrencyV4codeSSvg",
+                "mangledName": "$s9MoneyHash8CurrencyV4codeSSvg",
+                "moduleName": "MoneyHash",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "name",
+            "printedName": "name",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9MoneyHash8CurrencyV4nameSSvp",
+            "mangledName": "$s9MoneyHash8CurrencyV4nameSSvp",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9MoneyHash8CurrencyV4nameSSvg",
+                "mangledName": "$s9MoneyHash8CurrencyV4nameSSvg",
+                "moduleName": "MoneyHash",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "minorUnit",
+            "printedName": "minorUnit",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9MoneyHash8CurrencyV9minorUnitSivp",
+            "mangledName": "$s9MoneyHash8CurrencyV9minorUnitSivp",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9MoneyHash8CurrencyV9minorUnitSivg",
+                "mangledName": "$s9MoneyHash8CurrencyV9minorUnitSivg",
+                "moduleName": "MoneyHash",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Currency",
+                "printedName": "MoneyHash.Currency",
+                "usr": "s:9MoneyHash8CurrencyV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decoder",
+                "printedName": "any Swift.Decoder",
+                "usr": "s:s7DecoderP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:9MoneyHash8CurrencyV4fromACs7Decoder_p_tKcfc",
+            "mangledName": "$s9MoneyHash8CurrencyV4fromACs7Decoder_p_tKcfc",
+            "moduleName": "MoneyHash",
+            "implicit": true,
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "encode",
+            "printedName": "encode(to:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Encoder",
+                "printedName": "any Swift.Encoder",
+                "usr": "s:s7EncoderP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9MoneyHash8CurrencyV6encode2toys7Encoder_p_tKF",
+            "mangledName": "$s9MoneyHash8CurrencyV6encode2toys7Encoder_p_tKF",
+            "moduleName": "MoneyHash",
+            "implicit": true,
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Currency",
+                "printedName": "MoneyHash.Currency",
+                "usr": "s:9MoneyHash8CurrencyV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Currency",
+                "printedName": "MoneyHash.Currency",
+                "usr": "s:9MoneyHash8CurrencyV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9MoneyHash8CurrencyV2eeoiySbAC_ACtFZ",
+            "mangledName": "$s9MoneyHash8CurrencyV2eeoiySbAC_ACtFZ",
+            "moduleName": "MoneyHash",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:9MoneyHash8CurrencyV",
+        "mangledName": "$s9MoneyHash8CurrencyV",
+        "moduleName": "MoneyHash",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ConvertAmountResponse",
+        "printedName": "ConvertAmountResponse",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "amount",
+            "printedName": "amount",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9MoneyHash21ConvertAmountResponseV6amountSdvp",
+            "mangledName": "$s9MoneyHash21ConvertAmountResponseV6amountSdvp",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Double",
+                    "printedName": "Swift.Double",
+                    "usr": "s:Sd"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9MoneyHash21ConvertAmountResponseV6amountSdvg",
+                "mangledName": "$s9MoneyHash21ConvertAmountResponseV6amountSdvg",
+                "moduleName": "MoneyHash",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "currency",
+            "printedName": "currency",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9MoneyHash21ConvertAmountResponseV8currencySSvp",
+            "mangledName": "$s9MoneyHash21ConvertAmountResponseV8currencySSvp",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9MoneyHash21ConvertAmountResponseV8currencySSvg",
+                "mangledName": "$s9MoneyHash21ConvertAmountResponseV8currencySSvg",
+                "moduleName": "MoneyHash",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "localCurrency",
+            "printedName": "localCurrency",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9MoneyHash21ConvertAmountResponseV13localCurrencySSSgvp",
+            "mangledName": "$s9MoneyHash21ConvertAmountResponseV13localCurrencySSSgvp",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9MoneyHash21ConvertAmountResponseV13localCurrencySSSgvg",
+                "mangledName": "$s9MoneyHash21ConvertAmountResponseV13localCurrencySSSgvg",
+                "moduleName": "MoneyHash",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "conversions",
+            "printedName": "conversions",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[MoneyHash.ConvertedAmount]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ConvertedAmount",
+                    "printedName": "MoneyHash.ConvertedAmount",
+                    "usr": "s:9MoneyHash15ConvertedAmountV"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9MoneyHash21ConvertAmountResponseV11conversionsSayAA09ConvertedD0VGvp",
+            "mangledName": "$s9MoneyHash21ConvertAmountResponseV11conversionsSayAA09ConvertedD0VGvp",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[MoneyHash.ConvertedAmount]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ConvertedAmount",
+                        "printedName": "MoneyHash.ConvertedAmount",
+                        "usr": "s:9MoneyHash15ConvertedAmountV"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9MoneyHash21ConvertAmountResponseV11conversionsSayAA09ConvertedD0VGvg",
+                "mangledName": "$s9MoneyHash21ConvertAmountResponseV11conversionsSayAA09ConvertedD0VGvg",
+                "moduleName": "MoneyHash",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ConvertAmountResponse",
+                "printedName": "MoneyHash.ConvertAmountResponse",
+                "usr": "s:9MoneyHash21ConvertAmountResponseV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decoder",
+                "printedName": "any Swift.Decoder",
+                "usr": "s:s7DecoderP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:9MoneyHash21ConvertAmountResponseV4fromACs7Decoder_p_tKcfc",
+            "mangledName": "$s9MoneyHash21ConvertAmountResponseV4fromACs7Decoder_p_tKcfc",
+            "moduleName": "MoneyHash",
+            "implicit": true,
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "encode",
+            "printedName": "encode(to:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Encoder",
+                "printedName": "any Swift.Encoder",
+                "usr": "s:s7EncoderP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9MoneyHash21ConvertAmountResponseV6encode2toys7Encoder_p_tKF",
+            "mangledName": "$s9MoneyHash21ConvertAmountResponseV6encode2toys7Encoder_p_tKF",
+            "moduleName": "MoneyHash",
+            "implicit": true,
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ConvertAmountResponse",
+                "printedName": "MoneyHash.ConvertAmountResponse",
+                "usr": "s:9MoneyHash21ConvertAmountResponseV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ConvertAmountResponse",
+                "printedName": "MoneyHash.ConvertAmountResponse",
+                "usr": "s:9MoneyHash21ConvertAmountResponseV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9MoneyHash21ConvertAmountResponseV2eeoiySbAC_ACtFZ",
+            "mangledName": "$s9MoneyHash21ConvertAmountResponseV2eeoiySbAC_ACtFZ",
+            "moduleName": "MoneyHash",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:9MoneyHash21ConvertAmountResponseV",
+        "mangledName": "$s9MoneyHash21ConvertAmountResponseV",
+        "moduleName": "MoneyHash",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ConvertedAmount",
+        "printedName": "ConvertedAmount",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "currency",
+            "printedName": "currency",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9MoneyHash15ConvertedAmountV8currencySSvp",
+            "mangledName": "$s9MoneyHash15ConvertedAmountV8currencySSvp",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9MoneyHash15ConvertedAmountV8currencySSvg",
+                "mangledName": "$s9MoneyHash15ConvertedAmountV8currencySSvg",
+                "moduleName": "MoneyHash",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "amount",
+            "printedName": "amount",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9MoneyHash15ConvertedAmountV6amountSdvp",
+            "mangledName": "$s9MoneyHash15ConvertedAmountV6amountSdvp",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Double",
+                    "printedName": "Swift.Double",
+                    "usr": "s:Sd"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9MoneyHash15ConvertedAmountV6amountSdvg",
+                "mangledName": "$s9MoneyHash15ConvertedAmountV6amountSdvg",
+                "moduleName": "MoneyHash",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "minorUnit",
+            "printedName": "minorUnit",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9MoneyHash15ConvertedAmountV9minorUnitSivp",
+            "mangledName": "$s9MoneyHash15ConvertedAmountV9minorUnitSivp",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9MoneyHash15ConvertedAmountV9minorUnitSivg",
+                "mangledName": "$s9MoneyHash15ConvertedAmountV9minorUnitSivg",
+                "moduleName": "MoneyHash",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "rate",
+            "printedName": "rate",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9MoneyHash15ConvertedAmountV4rateSdvp",
+            "mangledName": "$s9MoneyHash15ConvertedAmountV4rateSdvp",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Double",
+                    "printedName": "Swift.Double",
+                    "usr": "s:Sd"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9MoneyHash15ConvertedAmountV4rateSdvg",
+                "mangledName": "$s9MoneyHash15ConvertedAmountV4rateSdvg",
+                "moduleName": "MoneyHash",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "rateAt",
+            "printedName": "rateAt",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9MoneyHash15ConvertedAmountV6rateAtSSvp",
+            "mangledName": "$s9MoneyHash15ConvertedAmountV6rateAtSSvp",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9MoneyHash15ConvertedAmountV6rateAtSSvg",
+                "mangledName": "$s9MoneyHash15ConvertedAmountV6rateAtSSvg",
+                "moduleName": "MoneyHash",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "source",
+            "printedName": "source",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9MoneyHash15ConvertedAmountV6sourceSSvp",
+            "mangledName": "$s9MoneyHash15ConvertedAmountV6sourceSSvp",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9MoneyHash15ConvertedAmountV6sourceSSvg",
+                "mangledName": "$s9MoneyHash15ConvertedAmountV6sourceSSvg",
+                "moduleName": "MoneyHash",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ConvertedAmount",
+                "printedName": "MoneyHash.ConvertedAmount",
+                "usr": "s:9MoneyHash15ConvertedAmountV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decoder",
+                "printedName": "any Swift.Decoder",
+                "usr": "s:s7DecoderP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:9MoneyHash15ConvertedAmountV4fromACs7Decoder_p_tKcfc",
+            "mangledName": "$s9MoneyHash15ConvertedAmountV4fromACs7Decoder_p_tKcfc",
+            "moduleName": "MoneyHash",
+            "implicit": true,
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "encode",
+            "printedName": "encode(to:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Encoder",
+                "printedName": "any Swift.Encoder",
+                "usr": "s:s7EncoderP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9MoneyHash15ConvertedAmountV6encode2toys7Encoder_p_tKF",
+            "mangledName": "$s9MoneyHash15ConvertedAmountV6encode2toys7Encoder_p_tKF",
+            "moduleName": "MoneyHash",
+            "implicit": true,
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ConvertedAmount",
+                "printedName": "MoneyHash.ConvertedAmount",
+                "usr": "s:9MoneyHash15ConvertedAmountV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ConvertedAmount",
+                "printedName": "MoneyHash.ConvertedAmount",
+                "usr": "s:9MoneyHash15ConvertedAmountV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9MoneyHash15ConvertedAmountV2eeoiySbAC_ACtFZ",
+            "mangledName": "$s9MoneyHash15ConvertedAmountV2eeoiySbAC_ACtFZ",
+            "moduleName": "MoneyHash",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:9MoneyHash15ConvertedAmountV",
+        "mangledName": "$s9MoneyHash15ConvertedAmountV",
+        "moduleName": "MoneyHash",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MoneyHash",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
         "kind": "TypeDecl",
         "name": "ApplePayConfiguration",
         "printedName": "ApplePayConfiguration",
@@ -42409,49 +45206,56 @@
     {
       "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/Methods\/SavedCard.swift",
       "kind": "StringLiteral",
-      "offset": 2611,
+      "offset": 2887,
       "length": 8,
       "value": "\"last_4\""
     },
     {
       "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/Methods\/SavedCard.swift",
       "kind": "StringLiteral",
-      "offset": 2647,
+      "offset": 2923,
       "length": 14,
       "value": "\"expiry_month\""
     },
     {
       "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/Methods\/SavedCard.swift",
       "kind": "StringLiteral",
-      "offset": 2688,
+      "offset": 2964,
       "length": 13,
       "value": "\"expiry_year\""
     },
     {
       "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/Methods\/SavedCard.swift",
       "kind": "StringLiteral",
-      "offset": 2767,
+      "offset": 3043,
       "length": 13,
       "value": "\"require_cvv\""
     },
     {
       "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/Methods\/SavedCard.swift",
       "kind": "StringLiteral",
-      "offset": 2806,
+      "offset": 3082,
       "length": 12,
       "value": "\"cvv_config\""
     },
     {
       "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/Methods\/SavedCard.swift",
       "kind": "StringLiteral",
-      "offset": 2865,
+      "offset": 3141,
       "length": 5,
       "value": "\"bin\""
     },
     {
       "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/Methods\/SavedCard.swift",
       "kind": "StringLiteral",
-      "offset": 3374,
+      "offset": 3178,
+      "length": 18,
+      "value": "\"tokens_available\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/Methods\/SavedCard.swift",
+      "kind": "StringLiteral",
+      "offset": 4463,
       "length": 14,
       "value": "\"digits_count\""
     },
@@ -42626,21 +45430,21 @@
     {
       "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/Core\/DefaultMoneyHashSDK.swift",
       "kind": "IntegerLiteral",
-      "offset": 23319,
+      "offset": 23562,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/Core\/DefaultMoneyHashSDK.swift",
       "kind": "IntegerLiteral",
-      "offset": 23346,
+      "offset": 23589,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/Core\/DefaultMoneyHashSDK.swift",
       "kind": "IntegerLiteral",
-      "offset": 24088,
+      "offset": 25587,
       "length": 1,
       "value": "3"
     },
@@ -42908,7 +45712,7 @@
       "kind": "StringLiteral",
       "offset": 97,
       "length": 7,
-      "value": "\"4.2.6\""
+      "value": "\"4.2.7\""
     },
     {
       "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/Constant\/MHConstants.swift",
@@ -43042,6 +45846,34 @@
       "offset": 1703,
       "length": 21,
       "value": "\"issuer_country_code\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/Models\/Currencies.swift",
+      "kind": "StringLiteral",
+      "offset": 546,
+      "length": 12,
+      "value": "\"minor_unit\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/Models\/Currencies.swift",
+      "kind": "StringLiteral",
+      "offset": 1330,
+      "length": 16,
+      "value": "\"local_currency\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/Models\/Currencies.swift",
+      "kind": "StringLiteral",
+      "offset": 2184,
+      "length": 12,
+      "value": "\"minor_unit\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/Models\/Currencies.swift",
+      "kind": "StringLiteral",
+      "offset": 2237,
+      "length": 9,
+      "value": "\"rate_at\""
     },
     {
       "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/Models\/ApplePayConfiguration.swift",
