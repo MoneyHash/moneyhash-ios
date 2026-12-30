@@ -38722,6 +38722,128 @@
             ]
           },
           {
+            "kind": "Var",
+            "name": "localScheme",
+            "printedName": "localScheme",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9MoneyHash10LookupDataV11localSchemeSSSgvp",
+            "mangledName": "$s9MoneyHash10LookupDataV11localSchemeSSSgvp",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9MoneyHash10LookupDataV11localSchemeSSSgvg",
+                "mangledName": "$s9MoneyHash10LookupDataV11localSchemeSSSgvg",
+                "moduleName": "MoneyHash",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "allBrands",
+            "printedName": "allBrands",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[MoneyHash.LookupBrand]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LookupBrand",
+                    "printedName": "MoneyHash.LookupBrand",
+                    "usr": "s:9MoneyHash11LookupBrandV"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9MoneyHash10LookupDataV9allBrandsSayAA0C5BrandVGvp",
+            "mangledName": "$s9MoneyHash10LookupDataV9allBrandsSayAA0C5BrandVGvp",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[MoneyHash.LookupBrand]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LookupBrand",
+                        "printedName": "MoneyHash.LookupBrand",
+                        "usr": "s:9MoneyHash11LookupBrandV"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9MoneyHash10LookupDataV9allBrandsSayAA0C5BrandVGvg",
+                "mangledName": "$s9MoneyHash10LookupDataV9allBrandsSayAA0C5BrandVGvg",
+                "moduleName": "MoneyHash",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
             "kind": "Constructor",
             "name": "init",
             "printedName": "init(from:)",
@@ -38776,6 +38898,154 @@
         "declKind": "Struct",
         "usr": "s:9MoneyHash10LookupDataV",
         "mangledName": "$s9MoneyHash10LookupDataV",
+        "moduleName": "MoneyHash",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "LookupBrand",
+        "printedName": "LookupBrand",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "brand",
+            "printedName": "brand",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9MoneyHash11LookupBrandV5brandSSvp",
+            "mangledName": "$s9MoneyHash11LookupBrandV5brandSSvp",
+            "moduleName": "MoneyHash",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9MoneyHash11LookupBrandV5brandSSvg",
+                "mangledName": "$s9MoneyHash11LookupBrandV5brandSSvg",
+                "moduleName": "MoneyHash",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "LookupBrand",
+                "printedName": "MoneyHash.LookupBrand",
+                "usr": "s:9MoneyHash11LookupBrandV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decoder",
+                "printedName": "any Swift.Decoder",
+                "usr": "s:s7DecoderP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:9MoneyHash11LookupBrandV4fromACs7Decoder_p_tKcfc",
+            "mangledName": "$s9MoneyHash11LookupBrandV4fromACs7Decoder_p_tKcfc",
+            "moduleName": "MoneyHash",
+            "implicit": true,
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "encode",
+            "printedName": "encode(to:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Encoder",
+                "printedName": "any Swift.Encoder",
+                "usr": "s:s7EncoderP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9MoneyHash11LookupBrandV6encode2toys7Encoder_p_tKF",
+            "mangledName": "$s9MoneyHash11LookupBrandV6encode2toys7Encoder_p_tKF",
+            "moduleName": "MoneyHash",
+            "implicit": true,
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:9MoneyHash11LookupBrandV",
+        "mangledName": "$s9MoneyHash11LookupBrandV",
         "moduleName": "MoneyHash",
         "declAttributes": [
           "AccessControl",
@@ -45712,7 +45982,7 @@
       "kind": "StringLiteral",
       "offset": 97,
       "length": 7,
-      "value": "\"4.2.7\""
+      "value": "\"4.2.8\""
     },
     {
       "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/Constant\/MHConstants.swift",
@@ -45822,30 +46092,44 @@
     {
       "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/Models\/LookupData.swift",
       "kind": "StringLiteral",
-      "offset": 1543,
+      "offset": 1931,
       "length": 11,
       "value": "\"card_type\""
     },
     {
       "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/Models\/LookupData.swift",
       "kind": "StringLiteral",
-      "offset": 1585,
+      "offset": 1973,
       "length": 18,
       "value": "\"first_six_digits\""
     },
     {
       "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/Models\/LookupData.swift",
       "kind": "StringLiteral",
-      "offset": 1653,
+      "offset": 2041,
       "length": 16,
       "value": "\"issuer_country\""
     },
     {
       "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/Models\/LookupData.swift",
       "kind": "StringLiteral",
-      "offset": 1703,
+      "offset": 2091,
       "length": 21,
       "value": "\"issuer_country_code\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/Models\/LookupData.swift",
+      "kind": "StringLiteral",
+      "offset": 2161,
+      "length": 14,
+      "value": "\"local_scheme\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/Models\/LookupData.swift",
+      "kind": "StringLiteral",
+      "offset": 2201,
+      "length": 12,
+      "value": "\"all_brands\""
     },
     {
       "filePath": "\/Users\/runner\/work\/mobile-one\/mobile-one\/iOS\/MoneyHash\/Models\/Currencies.swift",

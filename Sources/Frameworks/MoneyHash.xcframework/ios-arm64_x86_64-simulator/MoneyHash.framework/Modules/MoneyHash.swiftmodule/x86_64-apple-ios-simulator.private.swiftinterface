@@ -947,6 +947,13 @@ public struct LookupData : Swift.Codable, Swift.Sendable {
   public let issuerCountry: Swift.String?
   public let issuerCountryCode: Swift.String?
   public let product: Swift.String?
+  public let localScheme: Swift.String?
+  public let allBrands: [MoneyHash.LookupBrand]
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct LookupBrand : Swift.Codable, Swift.Sendable {
+  public let brand: Swift.String
   public func encode(to encoder: any Swift.Encoder) throws
   public init(from decoder: any Swift.Decoder) throws
 }

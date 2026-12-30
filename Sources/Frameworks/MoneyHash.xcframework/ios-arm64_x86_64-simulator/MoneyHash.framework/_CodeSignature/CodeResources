@@ -18,51 +18,51 @@
 		</data>
 		<key>Modules/MoneyHash.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		+RCAM4BuLqW+O9w7Hv9bZyx/IYs=
+		qppXDVtKBedY7TnVNLnUZ9ivI+Q=
 		</data>
 		<key>Modules/MoneyHash.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		YFpnMq0CYBsOeSH4VHmNERqwfB8=
+		82aNvAHcyaDL4LLipanZ5lv3Cf8=
 		</data>
 		<key>Modules/MoneyHash.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		vRqdBTeIx14/6f7Mh0TI41yq0wk=
+		8MRWnW+2vcC30je0R8v/UcwQ1ps=
 		</data>
 		<key>Modules/MoneyHash.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		PPQ7d4iy0Sx1Dok1sar35a3sKmc=
+		KY3j7esWplV2J7wyMxIoui1aLe0=
 		</data>
 		<key>Modules/MoneyHash.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		5HNAR+MMxjOwOqlt9bdk1Z3txDE=
+		gD7EPVbEfqmoO8zIfAuKRT0MNuM=
 		</data>
 		<key>Modules/MoneyHash.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		PPQ7d4iy0Sx1Dok1sar35a3sKmc=
+		KY3j7esWplV2J7wyMxIoui1aLe0=
 		</data>
 		<key>Modules/MoneyHash.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		K07tEsjnOClg2RGBV36AFwDjxVc=
+		Hxs7DcmHtwHGG3LCkWPZ7huxQK4=
 		</data>
 		<key>Modules/MoneyHash.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		vRqdBTeIx14/6f7Mh0TI41yq0wk=
+		8MRWnW+2vcC30je0R8v/UcwQ1ps=
 		</data>
 		<key>Modules/MoneyHash.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		emejxXzWHiBoY43ibUMEE2ypQjA=
+		mKV5xchQKYmj2RuIRwu0z9vy2Ik=
 		</data>
 		<key>Modules/MoneyHash.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		IMi4x/jCI1wZZQ/NhVhuzj8bejE=
+		Dkc6h3/8BuS+6yOWOa63mvn1mOk=
 		</data>
 		<key>Modules/MoneyHash.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		emejxXzWHiBoY43ibUMEE2ypQjA=
+		mKV5xchQKYmj2RuIRwu0z9vy2Ik=
 		</data>
 		<key>Modules/MoneyHash.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		5AU4++fmxynKHuOizUDQn+c3s70=
+		PzJESyTuXHEeuSK9xQ1ecAWBnj8=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -89,84 +89,84 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			1XzO9XVpfZIDJDxhQCpBf7uq2up48S08fctfo69AW7U=
+			+2LoB4whCBtA/UwJTf1vwer2BMw8BVYu0/1nLJVLgFE=
 			</data>
 		</dict>
 		<key>Modules/MoneyHash.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			DoB0yUQbr70hDNCy3YWO+gQQW3jUvoHjEsxBgIeITpc=
+			f6RornMO09XOw6HO/dwECxWHto0RfheuvKT/RivrcZ4=
 			</data>
 		</dict>
 		<key>Modules/MoneyHash.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			cfCrwLZXv+bHwDbGHYMu9iE978D2RmdzGmWVkG6XEL8=
+			y12Arcxdo3yF6ICU4uKnbqEbq6QaWaDJPiYSvN0S6jk=
 			</data>
 		</dict>
 		<key>Modules/MoneyHash.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LSGEWbg9sFiMN8U6kuJcyBfcaBh64V7cCNJMDKE8vCc=
+			XednNG4OPMbrMAKbbmjCb7D9SPkKmuF4ypD/Oly9+ac=
 			</data>
 		</dict>
 		<key>Modules/MoneyHash.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WUbD9IPUM07Kvocuy4Pex/exgjYWndQCZieq7l3E5w4=
+			DzIEcKWsFYE938fVEwBDfPLsoYInKsLrnGQD8n0VhsQ=
 			</data>
 		</dict>
 		<key>Modules/MoneyHash.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LSGEWbg9sFiMN8U6kuJcyBfcaBh64V7cCNJMDKE8vCc=
+			XednNG4OPMbrMAKbbmjCb7D9SPkKmuF4ypD/Oly9+ac=
 			</data>
 		</dict>
 		<key>Modules/MoneyHash.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			kklVSj8ZC2mP2Xla3ITn98CP52j95BpguWvH3WgwBa4=
+			+8Y0s/r1cOM0iCBXBoNesGbCOJigkhhFhzTD+8pAJms=
 			</data>
 		</dict>
 		<key>Modules/MoneyHash.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			cfCrwLZXv+bHwDbGHYMu9iE978D2RmdzGmWVkG6XEL8=
+			y12Arcxdo3yF6ICU4uKnbqEbq6QaWaDJPiYSvN0S6jk=
 			</data>
 		</dict>
 		<key>Modules/MoneyHash.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			OCHMS1bRkqyGXduBopZ2B1PPH0FYxWLWyxzWTNjbtB8=
+			5JloLgE3Z0LFnDeJfN4i/Gg9RkL4xY/bRTqJeiC1bs0=
 			</data>
 		</dict>
 		<key>Modules/MoneyHash.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			kBfcgSB67osL4BH27+oxq1+7OPJEAv5dbyKJdDjj1Tk=
+			ps19OjA4umWMOQ384yseJDd2vFmEqqi2GyczbnLEy8g=
 			</data>
 		</dict>
 		<key>Modules/MoneyHash.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			OCHMS1bRkqyGXduBopZ2B1PPH0FYxWLWyxzWTNjbtB8=
+			5JloLgE3Z0LFnDeJfN4i/Gg9RkL4xY/bRTqJeiC1bs0=
 			</data>
 		</dict>
 		<key>Modules/MoneyHash.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			pdYGJ8fAjn4yovMZFWxGnD7bPyun5UgnkKJhd8fyxjk=
+			MBsU6vxl2fvkrfQlhRi09A8UiyS5la/eIbyKvgOsaps=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
